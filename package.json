@@ -1,0 +1,13 @@
+{
+  "name": "elite-operator-protocol",
+  "version": "1.0.0",
+  "description": "Elite Operator Protocol landing page by Dr. Raymond Bayor",
+  "scripts": {
+    "deploy": "wrangler pages deploy dist",
+    "deploy:production": "wrangler pages deploy dist --branch=main",
+    "preview": "wrangler pages dev dist"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
